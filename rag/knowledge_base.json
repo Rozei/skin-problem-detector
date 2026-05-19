@@ -1,0 +1,134 @@
+{
+  "acne": [
+    {
+      "topic": "what_it_is",
+      "text": "Acne and rosacea are inflammatory facial conditions involving clogged pores, sebum overproduction and visible redness. Acne typically presents as papules, pustules and comedones; rosacea presents as flushing, persistent redness and small visible blood vessels."
+    },
+    {
+      "topic": "otc_options",
+      "text": "Common over-the-counter options include benzoyl peroxide (2.5-5%), salicylic acid (1-2%), and adapalene 0.1% gel for mild-to-moderate acne. For rosacea, gentle non-foaming cleansers and azelaic acid 10% are often recommended."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Avoid harsh scrubbing, fragranced products and very hot water. Patch-test new products on the jawline for 48 hours. Sun exposure can darken acne marks; use a mineral-based SPF 30+ daily."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "See a dermatologist if you have cystic / nodular acne, scarring, sudden severe flushing, or no improvement after 8-12 weeks of consistent OTC use. Prescription retinoids, antibiotics, hormonal therapies and isotretinoin require medical supervision."
+    }
+  ],
+
+  "eczema": [
+    {
+      "topic": "what_it_is",
+      "text": "Atopic dermatitis (eczema) is a chronic relapsing inflammatory skin condition. On the face it commonly involves dry, itchy, red patches, often around the eyelids, mouth and neck. Triggers include cold dry air, soaps, allergens and stress."
+    },
+    {
+      "topic": "otc_options",
+      "text": "Frequent moisturizing with thick fragrance-free emollients (ceramide-based, petrolatum) is the cornerstone. Short-term low-potency hydrocortisone 1% can help acute flares but should not be used continuously on the face for more than 1-2 weeks."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Use lukewarm water rather than hot. Pat dry; do not rub. Avoid common triggers: wool, fragrance, harsh detergents. Identify and avoid food triggers only with confirmed allergy testing - elimination diets without evidence are unhelpful."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "See a doctor if eczema is widespread, weeping / oozing (possible infection), affects sleep, or persists despite OTC measures. Topical calcineurin inhibitors and biologics are prescription options for moderate-severe disease."
+    }
+  ],
+
+  "psoriasis": [
+    {
+      "topic": "what_it_is",
+      "text": "Facial psoriasis presents as well-demarcated red plaques with silvery scale, often on the hairline, eyebrows and nasolabial folds. It is autoimmune and chronic, with flares triggered by stress, infection and certain medications."
+    },
+    {
+      "topic": "otc_options",
+      "text": "Gentle moisturizers and OTC salicylic acid lotions can help reduce scale. Coal-tar shampoos are useful for hairline involvement. Avoid harsh scrubs - they trigger the Koebner phenomenon (new lesions at sites of injury)."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Manage stress, avoid smoking and excess alcohol. Brief sun exposure can help but burns make psoriasis worse. Maintain consistent skincare even when the skin looks clear - relapse is common."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "Psoriasis on the face usually warrants a dermatologist visit. Prescription options include low-potency topical steroids (short-term), calcipotriene, calcineurin inhibitors and, for moderate-severe disease, systemic and biologic therapies."
+    }
+  ],
+
+  "melasma": [
+    {
+      "topic": "what_it_is",
+      "text": "Melasma and post-inflammatory hyperpigmentation are conditions of excess melanin deposition. Melasma presents as symmetric brown patches on the cheeks, forehead and upper lip and is strongly linked to sun, hormonal changes (pregnancy, oral contraceptives) and genetic predisposition."
+    },
+    {
+      "topic": "otc_options",
+      "text": "Strict daily broad-spectrum SPF 50+ (mineral / iron-oxide-containing for melasma) is the foundation. Niacinamide 4-5%, azelaic acid 10% and vitamin C serums can lighten pigmentation gradually over 8-12 weeks."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Sun exposure makes melasma worse, even on cloudy days and through windows. Wide-brim hats and visible-light protection (mineral SPF) matter as much as UV protection."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "See a dermatologist for hydroquinone, tretinoin and triple-combination cream regimens. Lasers and chemical peels can help but can also worsen melasma if mismanaged - they are not first-line."
+    }
+  ],
+
+  "seborrheic_dermatitis": [
+    {
+      "topic": "what_it_is",
+      "text": "Seborrheic dermatitis presents as flaky, greasy yellow scale on the scalp, eyebrows, nasolabial folds and behind the ears, often with mild redness. It is associated with the Malassezia yeast and is chronic / relapsing."
+    },
+    {
+      "topic": "otc_options",
+      "text": "Antifungal shampoos containing ketoconazole 1-2%, zinc pyrithione or selenium sulfide can be used (gently) on affected facial areas as a wash. Light fragrance-free moisturizers help with dryness from antifungal washes."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Avoid heavy occlusive products that feed the yeast. Stress and cold weather worsen flares. Treatment is a maintenance pattern rather than a cure - expect relapse without ongoing care."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "See a doctor if OTC antifungals don't help within a few weeks, or if there's significant inflammation. Prescription-strength antifungals and short courses of low-potency steroids may be needed."
+    }
+  ],
+
+  "contact_dermatitis": [
+    {
+      "topic": "what_it_is",
+      "text": "Contact dermatitis is an inflammatory reaction to a substance touching the skin - either irritant (a strong cleanser) or allergic (fragrance, nickel, preservatives). On the face it is often patchy and follows the area of exposure."
+    },
+    {
+      "topic": "otc_options",
+      "text": "Identify and stop the offending product. Cool compresses and bland emollients relieve acute irritation. Short-term OTC hydrocortisone 1% can calm allergic flares; oral antihistamines help with itch."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Patch-test new skincare on the inner forearm for 48 hours. Read full ingredient lists - 'fragrance' is one of the most common allergens. Keep a list of products you tolerate."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "See a doctor if the rash blisters, spreads, involves the eyes, or doesn't settle in 1-2 weeks. Patch testing in a dermatology clinic can identify the specific allergen."
+    }
+  ],
+
+  "vitiligo": [
+    {
+      "topic": "what_it_is",
+      "text": "Vitiligo is an autoimmune condition causing patchy loss of skin pigment, presenting as well-defined depigmented (chalk-white) patches. On the face it commonly affects the area around the eyes and mouth."
+    },
+    {
+      "topic": "otc_options",
+      "text": "There are no effective OTC treatments to repigment skin. Daily broad-spectrum SPF 50+ on depigmented areas is essential to prevent burns and reduce visible contrast. Cosmetic camouflage products (long-wear concealers, self-tanners with DHA) can mask patches."
+    },
+    {
+      "topic": "lifestyle",
+      "text": "Vitiligo is not contagious and not painful. Mental-health impact can be significant - support groups and counseling help. Sun protection is critical because burns can trigger new patches (Koebnerization)."
+    },
+    {
+      "topic": "see_a_doctor",
+      "text": "Vitiligo should be managed by a dermatologist. Treatments include topical calcineurin inhibitors, narrowband UVB phototherapy, and (recently) topical JAK inhibitors. Early treatment generally responds better than long-standing patches."
+    }
+  ]
+}
